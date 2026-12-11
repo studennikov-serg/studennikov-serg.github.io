@@ -1,7 +1,5 @@
 title: Sergey Studennikov
-description: >-
-  Malware investigations from a software engineer: script-layer loaders that target developers,
-  their command-and-control infrastructure, and how fast public feeds catch it.
+description: Malware that targets developers, and how fast public feeds catch it
 author: Sergey Studennikov
 url: https://studennikov-serg.github.io
 theme: minima
