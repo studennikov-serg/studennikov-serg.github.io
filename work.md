@@ -39,4 +39,4 @@ Software engineer with a reverse-engineering background. I build tools that extr
 ## How I work
 Samples stay in an isolated virtual machine. They are studied by static analysis and emulation without network access, and C2 servers are never contacted. Much of the code and analysis is produced with an AI agent (Claude). I direct the work, review the results and answer for every published claim.
 
-**Contact:** https://github.com/studennikov-serg
+**Contact:** [studennikov.sergey.26@gmail.com](mailto:studennikov.sergey.26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sergey-studennikov-7b948a184/) · [GitHub](https://github.com/studennikov-serg)
