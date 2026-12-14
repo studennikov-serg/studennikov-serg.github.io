@@ -10,6 +10,7 @@ minima:
   social_links:
     github: studennikov-serg
 header_pages:
+  - work.md
   - about.md
 exclude:
   - README.md
