@@ -10,7 +10,7 @@ description: "Nine recent AMOS loaders for macOS, emulated on Linux without a ne
 - All the servers were already in ThreatFox. What we did not find there were three Telegram channels that the samples use as a fallback. We submitted them.
 - Both loader types read an encrypted server address from a DNS TXT record, over HTTPS. They carry the same three Telegram channels.
 - A wrong answer to an environment check does not stop the sample. It quietly changes the key, and the strings decrypt to garbage.
-- The emulator is here: https://github.com/studennikov-serg/machoemu.
+- The emulator is here: [machoemu on GitHub](https://github.com/studennikov-serg/machoemu).
 
 ## How a sample finds its server
 
